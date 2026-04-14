@@ -7,7 +7,7 @@ edition = "2021"
 minreq = { version = "2.11.0", features = ["https"] }
 aes = { version = "0.8.3" }
 cbc = {version = "0.1.2", features = ["alloc", "std"] }
-rand = "0.8.5"
+rand = "0.9.3"
 anyhow = "1.0.75"
 rust-argon2 = "1.0.0"
 sha2 = "0.10.7"
